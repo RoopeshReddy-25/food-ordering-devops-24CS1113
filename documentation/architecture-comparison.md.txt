@@ -1,0 +1,17 @@
+                                        
+                                        Comparison Table
+
+
+   Criteria	                                Monolithic	                                          Microservices
+
+ Structure	                        One integrated application	                             Independent services
+ Deployment	                        Deployed as one unit	                                 Services deployed independently
+ Scaling	                        Entire application is scaled	                         Selected services are scaled
+ Fault Isolation	                Failure may affect the whole application	             Failures can be isolated
+ Development Complexity	            Simpler to start	                                     More complex
+ Technology Flexibility	            Uniform technology	                                     Different technologies can be used
+
+Which Architecture Would You Choose? Why?
+        I would choose Microservices Architecture for the Online Food Ordering System. 
+        It allows services such as Order, Payment, and Delivery to be developed and deployed independently. 
+        It also supports independent scaling, fault isolation, and better flexibility as the application grows.

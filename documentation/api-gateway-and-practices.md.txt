@@ -1,0 +1,19 @@
+1. What does an API Gateway do?
+    An API Gateway acts as a single entry point between the client application and multiple microservices.
+
+    Its responsibilities are:
+       1. Provides a single entry point for clients.
+       2. Routes requests to the appropriate microservice.
+       3. Supports authentication.
+       4. Provides rate limiting.
+       5. Validates requests and manages responses.
+
+    Example:
+        When a customer places an order, the API Gateway routes the request to the Order Service.
+
+2. Write Five Microservices Best Practices
+    1. Single Responsibility - Each service should perform one specific function.
+    2. Loose Coupling - Services should have minimum dependency on each other.
+    3. Independent Deployment - Each service should be deployable separately.
+    4. Fault Isolation - Failure of one service should not affect the entire system.
+    5. Independent Scaling - Services should be scaled according to their requirements.
